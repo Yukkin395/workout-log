@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.local
+*.local.json
+workout-backup-*.json
+/SPEC.md
+.DS_Store

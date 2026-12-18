@@ -1,0 +1,17 @@
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 110px), 1fr)); gap: 0; padding: 12px 3px; }
+.metric { padding: 3px 10px; min-width: 0; }
+.metric + .metric { border-left: 1px solid var(--line); }
+.metric p { color: var(--muted); font-size: 12px; font-weight: 650; }
+.metric strong { display: block; margin-top: 4px; font-size: clamp(20px, 5.5vw, 29px); line-height: 1.3; letter-spacing: -.045em; overflow-wrap: anywhere; }
+.metric small { font-size: 12px; margin-left: 3px; font-weight: 600; color: var(--muted); }
+.form { padding: 13px 14px; display: grid; gap: 10px; }
+.fields { display: grid; grid-template-columns: 1.3fr 1fr; gap: 8px; align-items: start; }
+.chart { display: grid; gap: 8px; padding: 12px 10px 6px; min-width: 0; }
+.chartHeader { display: flex; align-items: center; justify-content: space-between; padding-inline: 4px; }
+.periods { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; padding: 3px; border-radius: 8px; background: var(--field); }
+.periods button { padding-inline: 2px; background: transparent; color: var(--muted); }
+.periods button[aria-pressed="true"] { background: var(--surface); color: var(--accent); border-color: var(--line); }
+.chartArea { min-width: 0; height: 215px; }
+.observe { padding: 8px 10px 8px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.observe strong { display: block; }
+.observe small { color: var(--muted); font-weight: 650; }

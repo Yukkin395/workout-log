@@ -1,0 +1,23 @@
+.heading { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; }
+.datePanel { display: flex; justify-content: space-between; align-items: end; gap: 12px; padding: 14px; }
+.datePanel label { flex: 1; max-width: 290px; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; padding: 14px 0; }
+.stat { display: grid; gap: 4px; padding: 0 16px; }
+.stat + .stat { border-left: 1px solid var(--line); }
+.stat span { color: var(--muted); font-size: 12px; font-weight: 650; }
+.stat strong { font-size: 29px; line-height: 1.15; letter-spacing: -.04em; }
+.stat small { margin-left: 5px; color: var(--muted); font-size: 13px; font-weight: 600; }
+.actions { display: grid; grid-template-columns: 1.2fr 1fr; gap: 8px; }
+.exercise { padding: 12px 14px 8px; min-width: 0; }
+.exerciseHeader { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.previous { color: var(--muted); font-size: 12px; margin: 0 0 12px; overflow-wrap: anywhere; }
+.rows { display: grid; gap: 10px; }
+.setRow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .86fr) minmax(0, .9fr) 44px; align-items: end; gap: 6px; }
+.setRow.withSide { grid-template-columns: minmax(46px, .75fr) minmax(0, 1fr) minmax(0, .7fr) minmax(0, .78fr) 44px; }
+.setRow.single { grid-template-columns: minmax(0, 1fr) minmax(0, .86fr) minmax(0, .9fr); }
+.setRow.single.withSide { grid-template-columns: minmax(46px, .75fr) minmax(0, 1fr) minmax(0, .7fr) minmax(0, .78fr); }
+.setRow label { font-size: 11px; }
+.setRow input, .setRow select { padding-inline: 6px; }
+.footer { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 0 8px; margin-top: 8px; padding-top: 4px; border-top: 1px solid var(--line); }
+.footer label { padding: 0 5px; }
+.section { display: grid; gap: 10px; min-width: 0; }

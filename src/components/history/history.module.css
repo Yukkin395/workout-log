@@ -1,0 +1,15 @@
+.calendar { padding: 8px 10px 12px; }
+.calendarHeader { display: flex; align-items: center; justify-content: space-between; padding-bottom: 5px; }
+.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px 0; }
+.weekday { font-size: 12px; text-align: center; color: var(--muted); padding: 6px 0; }
+.day {
+  border: 0; background: transparent; min-height: 44px; width: 100%; border-radius: 8px;
+  position: relative; font-size: 14px; padding: 4px 0 8px;
+}
+.day[aria-pressed="true"] { background: var(--fill); color: var(--accent); font-weight: 750; }
+.day[aria-current="date"] { color: var(--accent); font-weight: 750; }
+.dot { position: absolute; left: calc(50% - 2px); bottom: 5px; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+.record { padding: 12px 14px; }
+.record ul { margin-top: 5px; }
+.record li { font-size: 14px; line-height: 1.65; }
+.details { display: grid; gap: 10px; }

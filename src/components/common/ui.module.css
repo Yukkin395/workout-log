@@ -1,0 +1,55 @@
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  border: 1px solid transparent; border-radius: 8px; min-height: 44px; padding: 8px 13px;
+  font-size: 14px; font-weight: 650; line-height: 1.4; background: var(--fill); color: var(--accent);
+}
+.button:active:not(:disabled) { opacity: .72; }
+.primary { background: var(--primary); color: white; }
+.plain { background: transparent; }
+.outline { background: var(--surface); border-color: var(--line); }
+.danger { background: var(--danger-fill); color: var(--danger); }
+.icon { width: 44px; height: 44px; flex: 0 0 44px; padding: 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.stack { display: grid; gap: 14px; min-width: 0; }
+.page { display: grid; gap: 22px; min-width: 0; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.spread { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-width: 0; }
+.field { display: grid; gap: 6px; min-width: 0; font-size: 13px; color: var(--muted); font-weight: 650; }
+.input {
+  width: 100%; min-height: 44px; border-radius: 8px; border: 1px solid var(--line);
+  padding: 8px 10px; background: var(--field); color: var(--ink); font-weight: 500;
+}
+.input[aria-invalid="true"] { border-color: var(--danger); }
+.input[type="date"] { display: block; text-align: start; color: var(--ink); }
+.input[type="date"]::-webkit-date-and-time-value { text-align: start; }
+.error { font-size: 12px; color: var(--danger); font-weight: 600; }
+.alert { background: var(--danger-fill); color: var(--danger); padding: 10px 12px; border-radius: 8px; overflow-wrap: anywhere; }
+.muted { color: var(--muted); font-size: 13px; }
+.empty { display: grid; justify-items: center; text-align: center; gap: 12px; padding: 38px 16px; }
+.emptyIcon {
+  width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center;
+  color: var(--accent); background: var(--fill);
+}
+.sectionLabel { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .07em; }
+.dialog {
+  width: min(calc(100% - 32px), 530px); max-width: 100%; max-height: min(82dvh, 720px);
+  padding: 0; color: var(--ink); background: var(--surface); border: 1px solid var(--line);
+  border-radius: 16px; overscroll-behavior: contain;
+}
+.dialog::backdrop { background: #11192b80; }
+.dialogHead {
+  position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between;
+  align-items: center; gap: 8px; padding: 8px 10px 8px 18px; border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+.dialogBody { padding: 16px 18px 22px; display: grid; gap: 12px; }
+.toggle { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; cursor: pointer; }
+.list > * + * { border-top: 1px solid var(--line); }
+.listButton {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: start;
+  width: 100%; min-width: 0; min-height: 54px; padding: 8px 12px;
+  border: 0; background: transparent; border-radius: 8px;
+}
+.listButton span { min-width: 0; overflow-wrap: anywhere; }
+.listButton svg { flex-shrink: 0; color: var(--accent); }
+.listButton:active:not(:disabled) { background: var(--fill); }

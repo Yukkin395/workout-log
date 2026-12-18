@@ -1,0 +1,5 @@
+.item { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 2px 8px; padding: 8px 8px 8px 13px; }
+.itemText { flex: 1 1 150px; min-width: 0; overflow-wrap: anywhere; }
+.itemActions { margin-left: auto; display: flex; align-items: center; }
+.itemTitle { font-weight: 650; }
+.pickerRow { border-top: 1px solid var(--line); }

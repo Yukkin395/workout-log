@@ -1,0 +1,35 @@
+.shell { min-height: 100dvh; }
+.top {
+  padding: env(safe-area-inset-top) max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
+  background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.topInner {
+  max-width: var(--screen); margin: 0 auto; min-height: 62px;
+  display: flex; align-items: center; justify-content: space-between; gap: 5px;
+}
+.brand { display: flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 750; min-width: 0; }
+.brandIcon {
+  display: grid; place-items: center; width: 31px; height: 31px; border-radius: 8px;
+  background: var(--primary); color: white;
+}
+.content {
+  max-width: calc(var(--screen) + 32px); margin: 0 auto; padding:
+    clamp(21px, 4vw, 38px) max(16px, env(safe-area-inset-right)) calc(var(--tab-height) + 26px)
+    max(16px, env(safe-area-inset-left));
+}
+.tabs {
+  position: fixed; bottom: 0; width: 100%; z-index: 4; background: var(--surface);
+  border-top: 1px solid var(--line); padding: 0 max(12px, env(safe-area-inset-right)) env(safe-area-inset-bottom)
+    max(12px, env(safe-area-inset-left));
+}
+.tabsInner { display: grid; grid-template-columns: repeat(3, 1fr); max-width: var(--screen); margin: 0 auto; }
+.tab {
+  display: grid; align-content: center; justify-items: center; gap: 3px;
+  min-height: 63px; background: transparent; border: 0; font-size: 11px; color: var(--muted); font-weight: 650;
+}
+.tab[aria-current="page"] { color: var(--accent); }
+.tabIcon { display: grid; place-items: center; width: 52px; height: 30px; border-radius: 8px; }
+.tab[aria-current="page"] .tabIcon { background: var(--fill); }
+.keyboard .tabs { visibility: hidden; }
+.keyboard .content { padding-bottom: calc(var(--tab-height) + var(--keyboard-inset, 0px) + 26px); }
+.update { margin-bottom: 14px; padding: 8px 12px; }
